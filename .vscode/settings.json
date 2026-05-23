@@ -1,0 +1,11 @@
+{
+    "editor.fontSize": 16,
+    "editor.codeLensFontSize": 16,
+    "editor.inlayHints.fontSize": 16,
+    "editor.minimap.sectionHeaderFontSize": 16,
+    "debug.console.fontSize": 14,
+    "scm.inputFontSize": 14,
+    "terminal.integrated.fontSize": 14,
+    "chat.editor.fontSize": 16,
+    "chat.fontSize": 16
+}
